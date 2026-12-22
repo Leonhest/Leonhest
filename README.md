@@ -39,6 +39,15 @@
 
 <br>
 
+<a href="https://leonhesthaug.com/#inside"><img src="assets/inside-models.jpg" alt="Inside models: ten neural networks you can look inside" width="100%"></a>
+
+<p>
+<a href="https://models.leonhesthaug.com"><img src="assets/btn/inside-open.png" alt="Open Inside models" height="36"></a>&nbsp;
+<a href="https://github.com/Leonhest/inside-models"><img src="assets/btn/inside-code.png" alt="GitHub" height="36"></a>
+</p>
+
+<br>
+
 <a href="https://leonhesthaug.com/#crab"><img src="assets/crab-nebula.jpg" alt="Crab Nebula: an exploded star in 3D" width="100%"></a>
 
 <p>
