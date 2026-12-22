@@ -39,11 +39,11 @@
 
 <br>
 
-<a href="https://leonhesthaug.com/#orbit"><img src="assets/satglobe.jpg" alt="SatGlobe: live 3D tracker for every satellite" width="100%"></a>
+<a href="https://leonhesthaug.com/#crab"><img src="assets/crab-nebula.jpg" alt="Crab Nebula: an exploded star in 3D" width="100%"></a>
 
 <p>
-<a href="https://satglobe.vercel.app/"><img src="assets/btn/sat-open.png" alt="Open SatGlobe" height="36"></a>&nbsp;
-<a href="https://github.com/Leonhest/satglobe"><img src="assets/btn/sat-code.png" alt="GitHub" height="36"></a>
+<a href="https://space.leonhesthaug.com"><img src="assets/btn/crab-open.png" alt="Open the Crab Nebula" height="36"></a>&nbsp;
+<a href="https://github.com/Leonhest/crab-nebula"><img src="assets/btn/crab-code.png" alt="GitHub" height="36"></a>
 </p>
 
 <br>
